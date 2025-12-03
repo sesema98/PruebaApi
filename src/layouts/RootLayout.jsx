@@ -1,6 +1,5 @@
 import { Outlet } from 'react-router-dom';
-import Header from '../components/Header';
-
+import Header from '../components/layout/Header.jsx';
 
 const RootLayout = () => {
     return (
@@ -8,8 +7,7 @@ const RootLayout = () => {
         <Header />
         <main>
             <Outlet />
-        </main>
-        <Footer /> 
+        </main> 
     </>
     );
 }
